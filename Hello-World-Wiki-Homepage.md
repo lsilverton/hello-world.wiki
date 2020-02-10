@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki! This is where I can play about with the GitHub wiki function and see what it's like...
+
+Basically, it's a journey of joyous discovery for all of us!
